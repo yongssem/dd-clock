@@ -263,6 +263,14 @@
       font-size: 0.85rem;
       color: var(--text-muted);
     }
+    .clock-updates summary {
+      padding: 0.35rem 0;
+      color: var(--text);
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .clock-updates summary:focus-visible { outline: 2px solid var(--primary); }
+    .clock-updates ul { max-width: 22rem; margin: 0.35rem 0; padding-left: 1.3rem; text-align: left; }
     footer a { color: var(--primary); text-decoration: none; font-weight: 600; }
     footer a:hover { text-decoration: underline; }
 
@@ -399,6 +407,13 @@
   </main>
 
   <footer>
+    <details class="clock-updates">
+      <summary>업데이트 내역 · <time datetime="2026-12-02">2026.12.02</time></summary>
+      <ul>
+        <li>첫 화면에서 마지막 업데이트 날짜와 내역을 볼 수 있어요.</li>
+        <li><time datetime="2026-05-16">2026.05.16</time> · 시계와 교시 시간표 화면을 다듬었어요.</li>
+      </ul>
+    </details>
     <span>© 2026 무궁무진클래스 · 용쌤</span>
     <a href="https://mumuclass.kr" target="_blank" rel="noopener">mumuclass.kr →</a>
   </footer>
